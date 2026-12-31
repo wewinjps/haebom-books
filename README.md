@@ -12,9 +12,14 @@ Public catalog of **해봄 (Haebom)** classic editions: public-domain novels and
 | EN 098 | Frankenstein; or, the Modern Prometheus | Mary Shelley | 230 | English | $3.99 |
 | Vol. 004 | Guy de Maupassant: Selected Stories (annotated) | Guy de Maupassant | 121 | English | $3.99 |
 | Vol. 005 | Franz Kafka: Selected Stories | Franz Kafka | 120 | English | $3.99 |
+| Vol. 006 | Anton Chekhov: Selected Short Stories | Anton Chekhov | 129 | English | $3.99 |
+| Vol. 007 | Oscar Wilde: Selected Tales | Oscar Wilde | 95 | English | $2.99 |
+| Vol. 008 | Jack London: Selected Stories | Jack London | 105 | English | $3.99 |
+| Vol. 009 | Leo Tolstoy: Selected Stories | Leo Tolstoy | 145 | English | $3.99 |
+| Vol. 010 | Fyodor Dostoevsky: Selected Stories | Fyodor Dostoevsky | 131 | English | $3.99 |
 | 제1권 | 오 헨리 베스트 단편선 | 오 헨리 | 132 | 한국어 | 4,900원 |
 
-Store links for each title are on the catalog page.
+Ten titles — nine English editions and one Korean edition. Store links for each title are on the catalog page (Payhip, Ko-fi, BOOTH, Lulu, XinXii, Stuvia, Portaly, Trinity Waves, CTEE).
 
 ## Public domain & disclosure
 
