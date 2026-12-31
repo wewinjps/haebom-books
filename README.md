@@ -9,7 +9,10 @@ Public catalog of **해봄 (Haebom)** classic editions: public-domain novels and
 | Vol. | Title | Author | Pages | Language | From |
 |---|---|---|---|---|---|
 | EN 100 | Pride and Prejudice | Jane Austen | 334 | English | $3.99 |
+| EN 099 | Wuthering Heights | Emily Brontë | 294 | English | $3.99 |
 | EN 098 | Frankenstein; or, the Modern Prometheus | Mary Shelley | 230 | English | $3.99 |
+| EN 097 | The Three Musketeers | Alexandre Dumas | 652 | English | $3.99 |
+| EN 096 | The Hunchback of Notre-Dame | Victor Hugo | 493 | English | $3.99 |
 | Vol. 004 | Guy de Maupassant: Selected Stories (annotated) | Guy de Maupassant | 121 | English | $3.99 |
 | Vol. 005 | Franz Kafka: Selected Stories | Franz Kafka | 120 | English | $3.99 |
 | Vol. 006 | Anton Chekhov: Selected Short Stories | Anton Chekhov | 129 | English | $3.99 |
@@ -19,7 +22,7 @@ Public catalog of **해봄 (Haebom)** classic editions: public-domain novels and
 | Vol. 010 | Fyodor Dostoevsky: Selected Stories | Fyodor Dostoevsky | 131 | English | $3.99 |
 | 제1권 | 오 헨리 베스트 단편선 | 오 헨리 | 132 | 한국어 | 4,900원 |
 
-Ten titles — nine English editions and one Korean edition. Store links for each title are on the catalog page (Payhip, Ko-fi, BOOTH, Lulu, XinXii, Stuvia, Portaly, Trinity Waves, CTEE).
+Thirteen titles — twelve English editions and one Korean edition. Store links for each title are on the catalog page (Payhip, Ko-fi, BOOTH, Lulu, XinXii, Stuvia, Spaaij, Trinity Waves, Systeme.io, Portaly, CTEE).
 
 ## Public domain & disclosure
 
