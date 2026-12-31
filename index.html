@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>해봄 · Haebom — World Classic Library (PDF Editions)</title>
+<meta name="description" content="Haebom (해봄) public-domain classic editions — Jane Austen (Pride and Prejudice, 334 pages), Mary Shelley (Frankenstein, 230 pages), Guy de Maupassant (121 pages), Franz Kafka (120 pages), O. Henry in Korean (132 pages). Fresh editions, introductions and notes. Instant PDF download.">
+<meta name="theme-color" content="#0b2a21">
+<meta property="og:type" content="website">
+<meta property="og:title" content="해봄 · Haebom — World Classic Library">
+<meta property="og:description" content="Freshly edited, annotated editions of public-domain classics. PDF · instant download · from $3.99.">
+<meta property="og:image" content="https://wewinjps.github.io/haebom-books/assets/og-image.jpg">
+<meta property="og:url" content="https://wewinjps.github.io/haebom-books/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wewinjps.github.io/haebom-books/assets/og-image.jpg">
+<link rel="canonical" href="https://wewinjps.github.io/haebom-books/">
+<link rel="icon" type="image/jpeg" href="assets/favicon.jpg">
+<style>
+  :root{
+    --bg-0:#06150f;
+    --bg-1:#0c2c22;
+    --bg-2:#0f3a2c;
+    --panel:rgba(255,255,255,.035);
+    --line:rgba(214,184,126,.28);
+    --gold:#d6b87e;
+    --gold-hi:#f0deac;
+    --cream:#f5efe0;
+    --muted:#b9b09a;
+    --dim:#8c8470;
+    --radius:18px;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif KR","Nanum Myeongjo",serif;
+    --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    color:var(--cream);
+    font-family:var(--sans);
+    line-height:1.55;
+    background:
+      radial-gradient(1200px 600px at 20% 0%, rgba(74,123,96,.35), transparent 60%),
+      radial-gradient(900px 520px at 110% 4%, rgba(40,90,70,.22), transparent 60%),
+      linear-gradient(180deg, var(--bg-1) 0%, var(--bg-0) 100%);
+    background-repeat:no-repeat;
+    background-color:var(--bg-0);
+    min-height:100vh;
+  }
+  a{color:var(--gold-hi)}
+  .skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:10}
+  .skip:focus{left:8px}
+  :focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px;border-radius:6px}
+
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+  /* ── header ───────────────────────────── */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 8px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+  .brand img{height:46px;width:auto;display:block}
+  .brand b{display:block;font-size:15px;letter-spacing:.32em;font-weight:700;color:var(--gold-hi)}
+  .brand small{display:block;font-size:12px;color:var(--muted);letter-spacing:.06em}
+  .top .tag{font-size:11px;letter-spacing:.2em;color:var(--dim);text-transform:uppercase;border:1px solid var(--line);padding:6px 10px;border-radius:999px;white-space:nowrap}
+
+  /* ── hero ─────────────────────────────── */
+  .hero{padding:26px 0 10px;text-align:left}
+  .eyebrow{font-size:11.5px;letter-spacing:.34em;color:var(--gold);margin:0 0 12px;font-weight:600}
+  h1{font-family:var(--serif);font-weight:700;font-size:clamp(38px,10vw,68px);line-height:1.02;letter-spacing:-.01em;margin:0 0 14px;color:var(--cream)}
+  .lede{max-width:640px;color:var(--muted);font-size:15px;margin:0}
+  .lede span{display:block;margin-top:6px;font-size:13.5px;color:var(--dim)}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+  .facts li{font-size:12px;letter-spacing:.08em;color:var(--gold-hi);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:rgba(214,184,126,.05)}
+
+  /* ── filter ───────────────────────────── */
+  .filters{display:flex;flex-wrap:nowrap;gap:6px;margin:26px 0 18px;padding:6px;border:1px solid var(--line);border-radius:999px;background:rgba(0,0,0,.18);width:max-content;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{
+    font:inherit;font-size:13px;font-weight:600;letter-spacing:.02em;flex:0 0 auto;
+    color:var(--muted);background:transparent;border:0;border-radius:999px;
+    padding:9px 13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+    transition:background .15s,color .15s;
+  }
+  .filters button .count{font-size:11px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:0 6px;min-width:20px;text-align:center;color:var(--gold)}
+  .filters button[aria-pressed="true"]{background:var(--gold);color:#10241c}
+  .filters button[aria-pressed="true"] .count{color:#10241c;border-color:rgba(16,36,28,.35)}
+  .filters button:hover:not([aria-pressed="true"]){color:var(--cream);background:rgba(255,255,255,.05)}
+
+  /* ── book cards ───────────────────────── */
+  .grid{display:grid;gap:22px;margin:0 0 34px}
+  .book{
+    display:grid;grid-template-columns:1fr;gap:0;
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:0 18px 50px rgba(0,0,0,.28);
+  }
+  .book[hidden]{display:none}
+  .coverbox{position:relative;background:radial-gradient(70% 70% at 50% 40%,rgba(214,184,126,.13),transparent 70%);padding:22px 22px 6px;display:flex;justify-content:center}
+  .coverbox img{width:min(260px,62vw);height:auto;display:block;border-radius:4px;box-shadow:0 16px 34px rgba(0,0,0,.55);}
+  .badge{position:absolute;left:14px;top:14px;font-size:11px;font-weight:700;letter-spacing:.16em;color:#10241c;background:var(--gold);border-radius:999px;padding:4px 10px}
+  .bookbody{padding:18px 20px 22px}
+  .series{font-size:10.5px;letter-spacing:.16em;color:var(--gold);margin:0 0 8px;font-weight:600;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .book h2{font-family:var(--serif);font-size:clamp(24px,6.4vw,32px);line-height:1.1;margin:0 0 8px;font-weight:700;color:var(--cream)}
+  .byline{font-size:13.5px;color:var(--muted);margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
+  .byline span{color:var(--dim)}
+  .specs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 12px;padding:0}
+  .specs li{font-size:11.5px;letter-spacing:.05em;color:var(--gold-hi);border:1px solid var(--line);border-radius:8px;padding:3px 8px}
+  .blurb{font-size:14.5px;color:#dcd5c4;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
+  details.toc{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:0 0 14px}
+  details.toc summary{cursor:pointer;font-size:13px;color:var(--gold-hi);font-weight:600;letter-spacing:.03em}
+  details.toc ol,details.toc ul{margin:10px 0 2px;padding-left:20px;font-size:13px;color:var(--muted);columns:1}
+  details.toc li{margin:3px 0;break-inside:avoid}
+  .price{display:flex;align-items:baseline;gap:8px;margin:0 0 12px}
+  .price .num{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--gold-hi);line-height:1}
+  .price .unit{font-size:12.5px;color:var(--dim)}
+
+  .buy{display:flex;flex-wrap:wrap;gap:8px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    font-size:13.5px;font-weight:600;line-height:1;
+    border:1px solid var(--line);border-radius:10px;padding:11px 13px;
+    color:var(--cream);background:rgba(255,255,255,.03);
+    transition:border-color .15s,background .15s,transform .05s;
+  }
+  .btn span{font-weight:500;color:var(--gold-hi);font-size:12.5px}
+  .btn:hover{border-color:var(--gold);background:rgba(214,184,126,.08)}
+  .btn:active{transform:translateY(1px)}
+  .btn.primary{background:linear-gradient(180deg,#e6cc93,#cba969);color:#16281f;border-color:transparent;font-weight:700}
+  .btn.primary span{color:#16281f;opacity:.85}
+  .btn.primary:hover{background:linear-gradient(180deg,#f0d9a4,#d5b477)}
+  .btn.note{color:var(--muted)}
+
+  .fine{font-size:11.5px;color:var(--dim);margin:12px 0 0;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+
+  /* ── JA panel ─────────────────────────── */
+  .ja-panel{border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));margin:0 0 34px}
+  .ja-panel h2{font-family:var(--serif);font-size:24px;margin:0 0 8px}
+  .ja-panel p{color:var(--muted);font-size:14px;margin:0 0 6px}
+  .ja-panel .jp{font-size:13px;color:var(--dim);margin-top:10px}
+  .ja-panel .buy{margin-top:16px}
+
+  /* ── why strip ────────────────────────── */
+  .why{display:grid;gap:12px;grid-template-columns:1fr;margin:0 0 28px}
+  .why div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:rgba(0,0,0,.14)}
+  .why b{display:block;font-size:13px;color:var(--gold-hi);letter-spacing:.04em;margin-bottom:3px}
+  .why span{font-size:12.5px;color:var(--muted)}
+
+  /* ── footer ───────────────────────────── */
+  footer{border-top:1px solid var(--line);margin-top:10px;padding:24px 0 46px;color:var(--dim);font-size:12.5px}
+  footer .fbrand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  footer .fbrand img{height:52px;width:auto}
+  footer p{margin:6px 0;max-width:760px}
+  footer strong{color:var(--muted);font-weight:600}
+
+  @media (min-width:720px){
+    .wrap{padding:0 28px}
+    .book{grid-template-columns:260px 1fr}
+    .coverbox{padding:26px 10px 26px 24px;align-items:center}
+    .coverbox img{width:100%}
+    .bookbody{padding:26px 26px 26px 16px}
+    .why{grid-template-columns:repeat(3,1fr)}
+    details.toc ol{columns:2}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#books">Skip to books / 책 목록으로</a>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Haebom — home">
+      <img src="assets/logo-en.png" alt="Haebom book emblem" width="57" height="46">
+      <span><b>HAEBOM</b><small>해봄 · Classic Editions</small></span>
+    </a>
+    <span class="tag">PDF Editions</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">HAEBOM CLASSICS · EN 100 · EN 098 · VOL. 004 – 005 · 001</p>
+      <h1>World Classic<br>Library</h1>
+      <p class="lede">
+        Freshly edited, annotated editions of public-domain classics, direct from the publisher.
+        <span lang="ko">퍼블릭 도메인 고전을 새로 번역·해설해 직접 판매합니다.</span>
+        <span lang="ja">パブリックドメインの古典を、新しい翻訳と注釈で。</span>
+      </p>
+      <ul class="facts">
+        <li>Public domain</li>
+        <li>Instant PDF download</li>
+        <li>From $3.99</li>
+        <li>English · 한국어</li>
+      </ul>
+    </section>
+
+    <nav class="filters" aria-label="Language filter / 언어 필터">
+      <button type="button" data-filter="all" aria-pressed="true">All <span class="count">5</span></button>
+      <button type="button" data-filter="en" aria-pressed="false">English <span class="count">4</span></button>
+      <button type="button" data-filter="ko" aria-pressed="false">한국어 <span class="count">1</span></button>
+      <button type="button" data-filter="ja" aria-pressed="false">日本語</button>
+    </nav>
+
+    <section id="books" class="grid" aria-label="Books">
+
+      <!-- ── EN_100 Pride and Prejudice (art cover · NEW) ── -->
+      <article class="book" data-lang="en" id="en100">
+        <div class="coverbox">
+          <span class="badge">EN · NEW</span>
+          <img src="assets/cover_en100.jpg" width="640" height="960" alt="Cover of Jane Austen: Pride and Prejudice (English Edition), 334 pages, Haebom" loading="lazy">
+        </div>
+        <div class="bookbody">
+          <p class="series">Haebom English Master Edition · Vol. 100</p>
+          <h2>Pride and<br>Prejudice</h2>
+          <p class="byline">Jane Austen <span>(1775–1817)</span> · Edited &amp; annotated by Haebom</p>
+          <ul class="specs"><li>334 pages</li><li>61 chapters</li><li>English</li><li>PDF</li><li>New introduction</li></ul>
+          <p class="blurb">Jane Austen's 1813 masterpiece, complete and unabridged — Elizabeth Bennet and Fitzwilliam Darcy move from prickly misjudgment to hard-won self-knowledge across Regency parlors, assemblies and country estates. The milestone 100th volume of the Haebom English Master Edition, with a new introduction and a clean A5 layout.</p>
+          <details class="toc">
+            <summary>What's inside</summary>
+            <ul>
+              <li>Complete unabridged text — all 61 chapters, 127,000+ words</li>
+              <li>New introduction by Haebom</li>
+              <li>Title page, full table of contents and colophon (public-domain basis, AI disclosure)</li>
+              <li>A5 layout with running headers and page numbers</li>
+            </ul>
+          </details>
+          <div class="price"><span class="num">$3.99</span><span class="unit">USD · instant PDF download</span></div>
+          <div class="buy">
+            <a class="btn primary" href="https://payhip.com/b/37WUY" target="_blank" rel="noopener">Payhip <span>$3.99</span></a>
+            <a class="btn" href="https://ko-fi.com/s/cba291e436" target="_blank" rel="noopener">Ko-fi <span>$3.99</span></a>
+            <a class="btn" href="https://haebom-books.booth.pm/items/9584162" target="_blank" rel="noopener">BOOTH <span>¥600</span></a>
+          </div>
+          <p class="fine">Public domain: first published 1813 (T. Egerton, London); author died 1817. Source text: Project Gutenberg #1342. AI-assisted edition with human editorial review (2026 AI disclosure in colophon). Digital download — refunds limited once delivered; faulty files re-sent or refunded.</p>
+        </div>
+      </article>
+
+      <!-- ── EN_098 Frankenstein (art cover · NEW) ────────── -->
+      <article class="book" data-lang="en" id="en098">
+        <div class="coverbox">
+          <span class="badge">EN · NEW</span>
+          <img src="assets/cover_en098.jpg" width="640" height="960" alt="Cover of Mary Shelley: Frankenstein (English Edition), 230 pages, Haebom" loading="lazy">
+        </div>
+        <div class="bookbody">
+          <p class="series">Haebom English Master Edition · Vol. 098</p>
+          <h2>Frankenstein;<br>or, the Modern Prometheus</h2>
+          <p class="byline">Mary Shelley <span>(1797–1851)</span> · Edited &amp; annotated by Haebom</p>
+          <ul class="specs"><li>230 pages</li><li>4 letters + 24 chapters</li><li>English</li><li>PDF</li><li>New introduction</li></ul>
+          <p class="blurb">Conceived in the stormy summer of 1816 and first published in 1818, Mary Shelley's <em>Frankenstein; or, The Modern Prometheus</em> is the founding myth of modern science fiction — Victor Frankenstein and his creature, from the Arctic ice to the limits of ambition and responsibility. Complete and unabridged, with a new introduction.</p>
+          <details class="toc">
+            <summary>What's inside</summary>
+            <ul>
+              <li>Complete unabridged text — the four letters and all 24 chapters, 75,000 words</li>
+              <li>New introduction by Haebom</li>
+              <li>Title page, full table of contents and colophon (public-domain basis, AI disclosure)</li>
+              <li>A5 layout with running headers and page numbers</li>
+            </ul>
+          </details>
+          <div class="price"><span class="num">$3.99</span><span class="unit">USD · instant PDF download</span></div>
+          <div class="buy">
+            <a class="btn primary" href="https://payhip.com/b/BdhNy" target="_blank" rel="noopener">Payhip <span>$3.99</span></a>
+            <a class="btn" href="https://ko-fi.com/s/a5d49fd8fc" target="_blank" rel="noopener">Ko-fi <span>$3.99</span></a>
+            <a class="btn" href="https://haebom-books.booth.pm/items/9584221" target="_blank" rel="noopener">BOOTH <span>¥600</span></a>
+          </div>
+          <p class="fine">Public domain: first published 1818 (Lackington, Hughes, Harding, Mavor &amp; Jones, London) and revised 1831 edition; author died 1851. Source text: Project Gutenberg #84. AI-assisted edition with human editorial review (2026 AI disclosure in colophon). Digital download — refunds limited once delivered; faulty files re-sent or refunded.</p>
+        </div>
+      </article>
+
+      <!-- ── en004 Maupassant ─────────────────────────────── -->
+      <article class="book" data-lang="en" id="en004">
+        <div class="coverbox">
+          <span class="badge">EN</span>
+          <img src="assets/cover_en004.jpg" width="640" height="908" alt="Cover of Guy de Maupassant: Selected Stories (English Edition), 121 pages, Haebom" loading="lazy">
+        </div>
+        <div class="bookbody">
+          <p class="series">World Classic Short Stories · Vol. 004</p>
+          <h2>Guy de Maupassant:<br>Selected Stories</h2>
+          <p class="byline">Guy de Maupassant <span>(1850–1893)</span> · Edited &amp; annotated by Haebom</p>
+          <ul class="specs"><li>121 pages</li><li>7 complete stories</li><li>English</li><li>PDF</li><li>Annotated</li></ul>
+          <p class="blurb">Seven masterworks of French realism — <em>The Necklace</em>, <em>Boule de Suif</em>, <em>A Piece of String</em>, <em>The Horla</em>, <em>Two Friends</em>, <em>Moonlight</em> and <em>Mademoiselle Fifi</em> — with French-term glossaries, reading guides and a Franco-Prussian War context appendix.</p>
+          <details class="toc">
+            <summary>Stories included (7)</summary>
+            <ol>
+              <li>The Necklace — p. 10</li>
+              <li>Boule de Suif — p. 26</li>
+              <li>A Piece of String — p. 46</li>
+              <li>The Horla — p. 58</li>
+              <li>Two Friends — p. 86</li>
+              <li>Moonlight — p. 98</li>
+              <li>Mademoiselle Fifi — p. 107</li>
+            </ol>
+          </details>
+          <div class="price"><span class="num">$3.99</span><span class="unit">USD · instant PDF download</span></div>
+          <div class="buy">
+            <a class="btn primary" href="https://www.lulu.com/shop/guy-de-maupassant/guy-de-maupassant-selected-stories-english-edition-121-pages-7-complete-stories/ebook/product-57mzez6.html" target="_blank" rel="noopener">Lulu <span>$3.99</span></a>
+            <a class="btn" href="https://ko-fi.com/s/fca2f62cdc" target="_blank" rel="noopener">Ko-fi <span>$3.99</span></a>
+            <a class="btn" href="https://haebom-books.booth.pm/items/9567316" target="_blank" rel="noopener">BOOTH <span>¥600</span></a>
+            <a class="btn" href="https://www.xinxii.com/fiction-literature-1/short-stories-10?product_id=542124" target="_blank" rel="noopener">XinXii <span>€3.99</span></a>
+            <a class="btn" href="https://wewinjps.systeme.io/maupassant-selected-stories" target="_blank" rel="noopener">Systeme.io <span>$3.99</span></a>
+            <a class="btn" href="https://payhip.com/b/qLrhR" target="_blank" rel="noopener">Payhip <span>$3.99</span></a>
+            <a class="btn" href="https://portaly.cc/haebom/product/0XhdLA1dAGWMi91bvgEy" target="_blank" rel="noopener">Portaly <span>$5</span></a>
+            <a class="btn note" href="https://www.stuvia.com/doc/13898838/guy-de-maupassant-selected-stories-annotated-study-guide-7-stories-121-pages" target="_blank" rel="noopener">Stuvia study guide <span>$4.98</span></a>
+          </div>
+          <p class="fine">Public domain: first published 1880–1887; author died 1893. AI-assisted edition with human editorial review (2026 AI disclosure in colophon). Digital download — refunds limited once delivered; faulty files re-sent or refunded.</p>
+        </div>
+      </article>
+
+      <!-- ── en005 Kafka ──────────────────────────────────── -->
+      <article class="book" data-lang="en" id="en005">
+        <div class="coverbox">
+          <span class="badge">EN</span>
+          <img src="assets/cover_en005.jpg" width="640" height="908" alt="Cover of Franz Kafka: Selected Stories (English Edition), 120 pages, Haebom" loading="lazy">
+        </div>
+        <div class="bookbody">
+          <p class="series">World Classic Short Stories · Vol. 005</p>
+          <h2>Franz Kafka:<br>Selected Stories</h2>
+          <p class="byline">Franz Kafka <span>(1883–1924)</span> · Edited &amp; annotated by Haebom</p>
+          <ul class="specs"><li>120 pages</li><li>5 complete works</li><li>English</li><li>PDF</li><li>Fresh translation</li></ul>
+          <p class="blurb">Five tales of Prague and the absurd in fresh English translations from the German originals — <em>The Metamorphosis</em>, <em>The Judgment</em>, <em>In the Penal Colony</em>, <em>A Hunger Artist</em> and <em>Before the Law</em> — with glossary, chronology and contextual notes.</p>
+          <details class="toc">
+            <summary>Works included (5)</summary>
+            <ol>
+              <li>The Metamorphosis — p. 9</li>
+              <li>The Judgment — p. 52</li>
+              <li>In the Penal Colony — p. 71</li>
+              <li>A Hunger Artist — p. 89</li>
+              <li>Before the Law — p. 105</li>
+            </ol>
+          </details>
+          <div class="price"><span class="num">$3.99</span><span class="unit">USD · instant PDF download</span></div>
+          <div class="buy">
+            <a class="btn primary" href="https://www.lulu.com/shop/franz-kafka/franz-kafka-selected-stories-english-edition-120-pages-5-complete-stories/ebook/product-95rnz9w.html" target="_blank" rel="noopener">Lulu <span>$3.99</span></a>
+            <a class="btn" href="https://ko-fi.com/s/04eb8b45dc" target="_blank" rel="noopener">Ko-fi <span>$3.99</span></a>
+            <a class="btn" href="https://haebom-books.booth.pm/items/9570706" target="_blank" rel="noopener">BOOTH <span>¥600</span></a>
+            <a class="btn" href="https://www.xinxii.com/franz-kafka-selected-stories-english-edition-542388" target="_blank" rel="noopener">XinXii <span>€3.99</span></a>
+            <a class="btn" href="https://payhip.com/b/7kM1Q" target="_blank" rel="noopener">Payhip <span>$3.99</span></a>
+          </div>
+          <p class="fine">Public domain: first published 1912–1922; author died 1924. AI-assisted edition with human editorial review (2026 AI disclosure in colophon). Digital download — refunds limited once delivered; faulty files re-sent or refunded.</p>
+        </div>
+      </article>
+
+      <!-- ── vol001 O. Henry (KO) ──────────────────────────── -->
+      <article class="book" data-lang="ko" id="vol001">
+        <div class="coverbox">
+          <span class="badge">한국어</span>
+          <img src="assets/cover_vol001.jpg" width="640" height="908" alt="오 헨리 베스트 단편선 표지 — 해봄, 132쪽" loading="lazy">
+        </div>
+        <div class="bookbody">
+          <p class="series">고전 명작 단편선 · 제1권</p>
+          <h2>오 헨리<br>베스트 단편선</h2>
+          <p class="byline">오 헨리 (윌리엄 시드니 포터) <span>(1862–1910)</span> · 번역·해설 해봄</p>
+          <ul class="specs"><li>132쪽</li><li>대표 단편 10편 완역</li><li>한국어</li><li>PDF</li><li>해설·어휘 메모</li></ul>
+          <p class="blurb">뉴욕의 밤과 평범한 사람들을 비추는 가장 따뜻한 반전. 오 헨리 대표 단편 10편을 검증된 영문 퍼블릭 도메인 원문에서 새로 완역했습니다. 작품별 해설과 어휘 메모, 작가 연보, 원문 출처 수록.</p>
+          <details class="toc">
+            <summary>수록작 10편</summary>
+            <ol>
+              <li>동방박사의 선물 — p. 6</li>
+              <li>마지막 잎새 — p. 17</li>
+              <li>20년 후 — p. 29</li>
+              <li>경찰과 찬송가 — p. 37</li>
+              <li>붉은 추장의 몸값 — p. 50</li>
+              <li>되찾은 개심 — p. 69</li>
+              <li>주문 제작 봄날 — p. 83</li>
+              <li>가구 딸린 방 — p. 94</li>
+              <li>천창이 있는 방 — p. 106</li>
+              <li>자동차가 기다리는 동안 — p. 118</li>
+            </ol>
+          </details>
+          <div class="price"><span class="num">4,900원</span><span class="unit">KRW · PDF 즉시 다운로드</span></div>
+          <div class="buy">
+            <a class="btn primary" href="https://ctee.kr/item/store/147445" target="_blank" rel="noopener">크티 <span>4,900원</span></a>
+            <a class="btn" href="https://moneyarchivelab.gumroad.com/l/o-henry-selected-stories-kr" target="_blank" rel="noopener">Gumroad <span>$3.99</span></a>
+            <a class="btn note" href="https://www.postype.com/@haebom-books/post/24056813" target="_blank" rel="noopener">포스타입 소개글 <span>무료 열람</span></a>
+          </div>
+          <p class="fine">퍼블릭 도메인: 원작 저작권 보호 기간 만료(사후 70년 경과). 기존 한국어 번역본은 참조하지 않았습니다. AI 보조 편집·인간 편집 검수(판권지에 2026 AI 기본법 고지 수록). 디지털 다운로드 상품 — 파일 전송 후 환불 제한, 파일 오류 시 재전송 또는 환불.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ── 日本語 panel (no Japanese edition yet) ─────────── -->
+    <section class="ja-panel" id="ja-panel" hidden aria-label="日本語">
+      <h2 lang="ja">日本語版は準備中です</h2>
+      <p lang="ja">現在ご用意しているのは英語版4冊（オースティン『高慢と偏見』、シェリー『フランケンシュタイン』、モーパッサン、カフカ）と韓国語版1冊（オー・ヘンリー）です。英語版はBOOTH（¥600・PDF）でもお求めいただけます。</p>
+      <p class="jp">Japanese editions are in preparation. English editions of Austen, Shelley, Maupassant and Kafka are available now on BOOTH for ¥600 each (PDF); the Korean O. Henry edition is on CTEE.</p>
+      <div class="buy">
+        <a class="btn primary" href="https://haebom-books.booth.pm/items/9584162" target="_blank" rel="noopener" lang="ja">オースティン『高慢と偏見』英語版 · BOOTH <span>¥600</span></a>
+        <a class="btn" href="https://haebom-books.booth.pm/items/9584221" target="_blank" rel="noopener" lang="ja">シェリー『フランケンシュタイン』英語版 · BOOTH <span>¥600</span></a>
+        <a class="btn" href="https://haebom-books.booth.pm/items/9567316" target="_blank" rel="noopener" lang="ja">モーパッサン 英語版 · BOOTH <span>¥600</span></a>
+        <a class="btn" href="https://haebom-books.booth.pm/items/9570706" target="_blank" rel="noopener" lang="ja">カフカ 英語版 · BOOTH <span>¥600</span></a>
+        <button class="btn" type="button" id="show-en">View English editions</button>
+      </div>
+    </section>
+
+    <section class="why" aria-label="Why Haebom editions">
+      <div><b>Public domain, verified</b><span>Original works published before 1931; authors deceased 70+ years. Sources are listed in each book.</span></div>
+      <div><b>Edited &amp; annotated</b><span>Fresh translations, glossaries, reading guides and context notes — prepared for modern readers.</span></div>
+      <div><b>Instant PDF</b><span>Buy directly on a store you already use. The PDF is delivered right after checkout.</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="fbrand">
+      <img src="assets/logo-kr.png" alt="" width="78" height="52">
+      <span><strong>해봄 (Haebom)</strong> — public-domain classic editions</span>
+    </div>
+    <p><strong>Public domain.</strong> All original works are in the public domain (authors deceased more than 70 years ago; first published before 1931). New translations, annotations and layout are by Haebom. Author fields name the original classic authors only.</p>
+    <p><strong>AI disclosure (2026 AI Basic Act).</strong> These editions were produced with the assistance of AI language tools and completed through human editorial review, including source-text checking, style editing and layout verification. The full notice is printed in each book's colophon.</p>
+    <p><strong>Prices.</strong> Store prices were checked on December 31, 2026 (KST) and may display in local currency. Digital downloads — refunds are limited once the file is delivered; damaged or non-working files are re-sent or refunded immediately.</p>
+    <p>© 2026 Haebom · 해봄</p>
+  </footer>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ItemList",
+  "name":"Haebom — World Classic Library",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"item":{"@type":"Book","name":"Pride and Prejudice (English Edition)","author":{"@type":"Person","name":"Jane Austen"},"publisher":{"@type":"Organization","name":"Haebom"},"inLanguage":"en","numberOfPages":334,"bookFormat":"https://schema.org/EBook","description":"Jane Austen's complete unabridged Pride and Prejudice — 61 chapters, 334-page PDF with a new introduction.","offers":{"@type":"Offer","price":"3.99","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://payhip.com/b/37WUY"}}},
+    {"@type":"ListItem","position":2,"item":{"@type":"Book","name":"Frankenstein (English Edition)","author":{"@type":"Person","name":"Mary Shelley"},"publisher":{"@type":"Organization","name":"Haebom"},"inLanguage":"en","numberOfPages":230,"bookFormat":"https://schema.org/EBook","description":"Mary Shelley's complete unabridged Frankenstein — four letters and 24 chapters, 230-page PDF with a new introduction.","offers":{"@type":"Offer","price":"3.99","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://payhip.com/b/BdhNy"}}},
+    {"@type":"ListItem","position":3,"item":{"@type":"Book","name":"Guy de Maupassant: Selected Stories (English Edition)","author":{"@type":"Person","name":"Guy de Maupassant"},"publisher":{"@type":"Organization","name":"Haebom"},"inLanguage":"en","numberOfPages":121,"bookFormat":"https://schema.org/EBook","description":"Seven complete Maupassant stories with French-term glossaries, reading guides and historical context appendix. 121-page PDF.","offers":{"@type":"Offer","price":"3.99","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.lulu.com/shop/guy-de-maupassant/guy-de-maupassant-selected-stories-english-edition-121-pages-7-complete-stories/ebook/product-57mzez6.html"}}},
+    {"@type":"ListItem","position":4,"item":{"@type":"Book","name":"Franz Kafka: Selected Stories (English Edition)","author":{"@type":"Person","name":"Franz Kafka"},"publisher":{"@type":"Organization","name":"Haebom"},"inLanguage":"en","numberOfPages":120,"bookFormat":"https://schema.org/EBook","description":"Five Kafka works in fresh English translations: The Metamorphosis, The Judgment, In the Penal Colony, A Hunger Artist, Before the Law. 120-page PDF.","offers":{"@type":"Offer","price":"3.99","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.lulu.com/shop/franz-kafka/franz-kafka-selected-stories-english-edition-120-pages-5-complete-stories/ebook/product-95rnz9w.html"}}},
+    {"@type":"ListItem","position":5,"item":{"@type":"Book","name":"오 헨리 베스트 단편선","author":{"@type":"Person","name":"O. Henry"},"publisher":{"@type":"Organization","name":"해봄"},"inLanguage":"ko","numberOfPages":132,"bookFormat":"https://schema.org/EBook","description":"오 헨리 대표 단편 10편 완역. 132쪽 PDF, 해설·어휘 메모 수록.","offers":{"@type":"Offer","price":"4900","priceCurrency":"KRW","availability":"https://schema.org/InStock","url":"https://ctee.kr/item/store/147445"}}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filters button'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.book'));
+  var jaPanel = document.getElementById('ja-panel');
+  var valid = {all:1, en:1, ko:1, ja:1};
+
+  function apply(filter){
+    if(!valid[filter]) filter = 'all';
+    buttons.forEach(function(b){
+      b.setAttribute('aria-pressed', b.dataset.filter === filter ? 'true' : 'false');
+    });
+    cards.forEach(function(c){
+      var show = filter === 'all' || c.dataset.lang === filter;
+      if(show){ c.removeAttribute('hidden'); } else { c.setAttribute('hidden',''); }
+    });
+    if(filter === 'ja'){
+      cards.forEach(function(c){ c.setAttribute('hidden',''); });
+      jaPanel.removeAttribute('hidden');
+    } else {
+      jaPanel.setAttribute('hidden','');
+    }
+    try{
+      var h = filter === 'all' ? '' : filter;
+      history.replaceState(null, '', h ? ('#' + h) : (location.pathname + location.search));
+    }catch(e){}
+  }
+
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.dataset.filter); });
+  });
+  var showEn = document.getElementById('show-en');
+  if(showEn){ showEn.addEventListener('click', function(){ apply('en'); }); }
+
+  var initial = (location.hash || '').replace('#','');
+  apply(valid[initial] ? initial : 'all');
+})();
+</script>
+</body>
+</html>
