@@ -1,0 +1,1706 @@
+[
+ {
+  "id": "ko-prophet",
+  "lang": "ko",
+  "title": "예언자",
+  "titleEn": "The Prophet",
+  "author": "Kahlil Gibran",
+  "group": "poetry",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/f6c277bd4d",
+    "price": "$7.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/1vZGy",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-botchan",
+  "lang": "ko",
+  "title": "도련님 봇짱",
+  "titleEn": "Botchan",
+  "author": "Natsume Sōseki",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/7e355cd4be",
+    "price": "$9.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/81PkQ",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-kokoro-p1",
+  "lang": "ko",
+  "title": "마음 제1부",
+  "titleEn": "Kokoro — Part 1",
+  "author": "Natsume Sōseki",
+  "group": "fiction",
+  "scope": "Part 1",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/c5ca0947de",
+    "price": "$7.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/I4MtY",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-wind-willows-p1",
+  "lang": "ko",
+  "title": "버드나무에 부는 바람 제1부",
+  "titleEn": "The Wind in the Willows — Part 1",
+  "author": "Kenneth Grahame",
+  "group": "children",
+  "scope": "Part 1",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/5323e40c3a",
+    "price": "$7.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/Eu5o4",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-secret-garden-p1",
+  "lang": "ko",
+  "title": "비밀의 화원 제1부",
+  "titleEn": "The Secret Garden — Part 1",
+  "author": "Frances Hodgson Burnett",
+  "group": "children",
+  "scope": "Part 1",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/4f1e5cf01a",
+    "price": "$7.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/YONjp",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-heart-darkness",
+  "lang": "ko",
+  "title": "어둠의 심연",
+  "titleEn": "Heart of Darkness",
+  "author": "Joseph Conrad",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/88583a5eeb",
+    "price": "$9.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/3HcwR",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-call-wild",
+  "lang": "ko",
+  "title": "야성의 부름",
+  "titleEn": "The Call of the Wild",
+  "author": "Jack London",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/d8209cd22a",
+    "price": "$7.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/L9TrZ",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-war-worlds",
+  "lang": "ko",
+  "title": "우주전쟁",
+  "titleEn": "The War of the Worlds",
+  "author": "H. G. Wells",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/7a8e4d8908",
+    "price": "$9.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/Q5Jzm",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-study-scarlet",
+  "lang": "ko",
+  "title": "주홍색 연구",
+  "titleEn": "A Study in Scarlet",
+  "author": "Arthur Conan Doyle",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/b66bf6bd04",
+    "price": "$9.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/xijmL",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-hound-baskervilles",
+  "lang": "ko",
+  "title": "바스커빌가의 개",
+  "titleEn": "The Hound of the Baskervilles",
+  "author": "Arthur Conan Doyle",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/b57ccf5b4d",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-peter-pan",
+  "lang": "ko",
+  "title": "피터 팬",
+  "titleEn": "Peter Pan",
+  "author": "J. M. Barrie",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/a99691101b",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-wizard-oz",
+  "lang": "ko",
+  "title": "오즈의 마법사",
+  "titleEn": "The Wonderful Wizard of Oz",
+  "author": "L. Frank Baum",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/ffe2e370e5",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-enchiridion",
+  "lang": "ko",
+  "title": "엔키리디온",
+  "titleEn": "Enchiridion",
+  "author": "Epictetus",
+  "group": "philosophy",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/4c8dacbead",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/msEUu",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-self-reliance",
+  "lang": "ko",
+  "title": "자기신뢰",
+  "titleEn": "Self-Reliance",
+  "author": "Ralph Waldo Emerson",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/ba4e762f23",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/3ZgUp",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-shortness-life",
+  "lang": "ko",
+  "title": "인생의 짧음에 대하여",
+  "titleEn": "On the Shortness of Life",
+  "author": "Seneca",
+  "group": "philosophy",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/0d9c142837",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/0Kauk",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/tEcRp",
+    "price": "$9.00",
+    "variant": "Audiobook Edition"
+   }
+  ]
+ },
+ {
+  "id": "ko-velveteen-rabbit",
+  "lang": "ko",
+  "title": "벨벳 토끼",
+  "titleEn": "The Velveteen Rabbit",
+  "author": "Margery Williams",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/d7f5abbdeb",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/IZy4t",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-ugly-duckling",
+  "lang": "ko",
+  "title": "미운 아기 오리",
+  "titleEn": "The Ugly Duckling",
+  "author": "Hans Christian Andersen",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/a2c3d1ef75",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/d1Dwn",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-little-match-girl",
+  "lang": "ko",
+  "title": "성냥팔이 소녀",
+  "titleEn": "The Little Match Girl",
+  "author": "Hans Christian Andersen",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/30f0af42f1",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/xgl4J",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-emperors-new-clothes",
+  "lang": "ko",
+  "title": "황제의 새 옷",
+  "titleEn": "The Emperor's New Clothes",
+  "author": "Hans Christian Andersen",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/0f237e4133",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/h4XSc",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-speckled-band",
+  "lang": "ko",
+  "title": "얼룩 끈 사건",
+  "titleEn": "The Adventure of the Speckled Band",
+  "author": "Arthur Conan Doyle",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/9cdf0b6bd8",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/Rl21q",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-bohemia",
+  "lang": "ko",
+  "title": "보헤미아 스캔들",
+  "titleEn": "A Scandal in Bohemia",
+  "author": "Arthur Conan Doyle",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/4aae1cc5c6",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/F1x7n",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-blue-carbuncle",
+  "lang": "ko",
+  "title": "푸른 석류석 사건",
+  "titleEn": "The Adventure of the Blue Carbuncle",
+  "author": "Arthur Conan Doyle",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/1f28709f43",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/GbrE3",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-owl-creek",
+  "lang": "ko",
+  "title": "올 크릭 다리에서 일어난 일",
+  "titleEn": "An Occurrence at Owl Creek Bridge",
+  "author": "Ambrose Bierce",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/e7d43aa6a6",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/VnXut",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-story-hour",
+  "lang": "ko",
+  "title": "한 시간의 이야기",
+  "titleEn": "The Story of an Hour",
+  "author": "Kate Chopin",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/e176f44d1a",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/jOREx",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-open-window",
+  "lang": "ko",
+  "title": "열린 창문",
+  "titleEn": "The Open Window",
+  "author": "Saki",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/0d74623c07",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/GiRrl",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-monkeys-paw",
+  "lang": "ko",
+  "title": "원숭이의 손",
+  "titleEn": "The Monkey's Paw",
+  "author": "W. W. Jacobs",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/e95fa647c3",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/sJh9F",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-rue-morgue",
+  "lang": "ko",
+  "title": "모르그가의 살인",
+  "titleEn": "The Murders in the Rue Morgue",
+  "author": "Edgar Allan Poe",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/26008da8ee",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/GLlxK",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-usher",
+  "lang": "ko",
+  "title": "어셔 가의 몰락",
+  "titleEn": "The Fall of the House of Usher",
+  "author": "Edgar Allan Poe",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/63febe5742",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/enX0Z",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-amontillado",
+  "lang": "ko",
+  "title": "아몬티야도 술통",
+  "titleEn": "The Cask of Amontillado",
+  "author": "Edgar Allan Poe",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/d581cc8113",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/gIFs8",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-masque-red-death",
+  "lang": "ko",
+  "title": "붉은 죽음의 가면무도회",
+  "titleEn": "The Masque of the Red Death",
+  "author": "Edgar Allan Poe",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/a4e7f0acad",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/MuZGb",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-tell-tale-heart",
+  "lang": "ko",
+  "title": "고자질하는 심장",
+  "titleEn": "The Tell-Tale Heart",
+  "author": "Edgar Allan Poe",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/4497db4bad",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/xDr8e",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-lady-dog",
+  "lang": "ko",
+  "title": "개를 데리고 다니는 여인",
+  "titleEn": "The Lady with the Dog",
+  "author": "Anton Chekhov",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/eaf4c4e1c2",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/DOG5m",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-bet",
+  "lang": "ko",
+  "title": "내기",
+  "titleEn": "The Bet",
+  "author": "Anton Chekhov",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/d08bdb9ec5",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/gAC36",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-necklace",
+  "lang": "ko",
+  "title": "목걸이",
+  "titleEn": "The Necklace",
+  "author": "Guy de Maupassant",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/1b87d412d6",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/0vJBX",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-in-grove",
+  "lang": "ko",
+  "title": "덤불 속",
+  "titleEn": "In a Grove",
+  "author": "Ryūnosuke Akutagawa",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/5c839a236c",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/L5ncO",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-rashomon",
+  "lang": "ko",
+  "title": "라쇼몬",
+  "titleEn": "Rashomon",
+  "author": "Ryūnosuke Akutagawa",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/e698d44d8d",
+    "price": "$3.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/9Zf7o",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-metamorphosis",
+  "lang": "ko",
+  "title": "변신",
+  "titleEn": "The Metamorphosis",
+  "author": "Franz Kafka",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "kofi",
+    "url": "https://ko-fi.com/s/fa4309660d",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-leaves-grass-sel",
+  "lang": "ko",
+  "title": "풀잎 핵심 선집",
+  "titleEn": "Leaves of Grass — Selected",
+  "author": "Walt Whitman",
+  "group": "poetry",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/2CFRz",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-nicomachean-sel",
+  "lang": "ko",
+  "title": "니코마코스 윤리학 핵심 선집",
+  "titleEn": "Nicomachean Ethics — Selected",
+  "author": "Aristotle",
+  "group": "philosophy",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/r4DOH",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-bushido-sel",
+  "lang": "ko",
+  "title": "무사도 핵심 선집",
+  "titleEn": "Bushido: The Soul of Japan — Selected",
+  "author": "Inazo Nitobe",
+  "group": "philosophy",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/i3yNk",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-hagakure-sel",
+  "lang": "ko",
+  "title": "하가쿠레 핵심 선집",
+  "titleEn": "Hagakure — Selected",
+  "author": "Yamamoto Tsunetomo",
+  "group": "philosophy",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/h9yH4",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-crowd-sel",
+  "lang": "ko",
+  "title": "군중심리 핵심 선집",
+  "titleEn": "The Crowd — Selected",
+  "author": "Gustave Le Bon",
+  "group": "essays",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/aXLpo",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-on-liberty-sel",
+  "lang": "ko",
+  "title": "자유론 핵심 선집",
+  "titleEn": "On Liberty — Selected",
+  "author": "John Stuart Mill",
+  "group": "philosophy",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/3fmzr",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-ethan-frome",
+  "lang": "ko",
+  "title": "이선 프롬",
+  "titleEn": "Ethan Frome",
+  "author": "Edith Wharton",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/4Rchv",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-rubaiyat",
+  "lang": "ko",
+  "title": "루바이야트",
+  "titleEn": "The Rubáiyát",
+  "author": "Omar Khayyam",
+  "group": "poetry",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/wSvBM",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-gitanjali",
+  "lang": "ko",
+  "title": "기탄잘리",
+  "titleEn": "Gitanjali",
+  "author": "Rabindranath Tagore",
+  "group": "poetry",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/ZEkKX",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-book-of-tea",
+  "lang": "ko",
+  "title": "차의 책",
+  "titleEn": "The Book of Tea",
+  "author": "Okakura Kakuzō",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/SsBM1",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-bartleby",
+  "lang": "ko",
+  "title": "필경사 바틀비",
+  "titleEn": "Bartleby, the Scrivener",
+  "author": "Herman Melville",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/VDf7Y",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-civil-disobedience",
+  "lang": "ko",
+  "title": "시민 불복종",
+  "titleEn": "Civil Disobedience",
+  "author": "Henry David Thoreau",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/sT81B",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-ransom-red-chief",
+  "lang": "ko",
+  "title": "붉은 추장의 몸값",
+  "titleEn": "The Ransom of Red Chief",
+  "author": "O. Henry",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/TQdys",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-last-leaf",
+  "lang": "ko",
+  "title": "마지막 잎새",
+  "titleEn": "The Last Leaf",
+  "author": "O. Henry",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/2EYdA",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-gift-magi",
+  "lang": "ko",
+  "title": "동방박사의 선물",
+  "titleEn": "The Gift of the Magi",
+  "author": "O. Henry",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/BkEUw",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-peter-rabbit",
+  "lang": "ko",
+  "title": "피터 래빗 이야기",
+  "titleEn": "The Tale of Peter Rabbit",
+  "author": "Beatrix Potter",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/wOJig",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-hansel-gretel",
+  "lang": "ko",
+  "title": "헨젤과 그레텔",
+  "titleEn": "Hansel and Gretel",
+  "author": "Brothers Grimm",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/7Vhfs",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-snow-white",
+  "lang": "ko",
+  "title": "백설공주",
+  "titleEn": "Snow White",
+  "author": "Brothers Grimm",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/UaTRr",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-snow-queen",
+  "lang": "ko",
+  "title": "눈의 여왕",
+  "titleEn": "The Snow Queen",
+  "author": "Hans Christian Andersen",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/WBXHj",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-little-mermaid",
+  "lang": "ko",
+  "title": "인어공주",
+  "titleEn": "The Little Mermaid",
+  "author": "Hans Christian Andersen",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/csjBC",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-happy-prince",
+  "lang": "ko",
+  "title": "행복한 왕자",
+  "titleEn": "The Happy Prince",
+  "author": "Oscar Wilde",
+  "group": "children",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/c1lHA",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-dubliners-sel",
+  "lang": "ko",
+  "title": "더블린 사람들 대표작 선집",
+  "titleEn": "Dubliners — Selected Stories",
+  "author": "James Joyce",
+  "group": "fiction",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/vcU6n",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-mowgli-sel",
+  "lang": "ko",
+  "title": "정글북 모글리 이야기 선집",
+  "titleEn": "The Jungle Book: Mowgli Stories",
+  "author": "Rudyard Kipling",
+  "group": "children",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/F57NP",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-franklin-autobio",
+  "lang": "ko",
+  "title": "벤저민 프랭클린 자서전",
+  "titleEn": "The Autobiography of Benjamin Franklin",
+  "author": "Benjamin Franklin",
+  "group": "history",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/0xcrf",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-flatland",
+  "lang": "ko",
+  "title": "플랫랜드",
+  "titleEn": "Flatland",
+  "author": "Edwin A. Abbott",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/Sr3bc",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-beyond-good-evil",
+  "lang": "ko",
+  "title": "선악의 저편",
+  "titleEn": "Beyond Good and Evil",
+  "author": "Friedrich Nietzsche",
+  "group": "philosophy",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/WDFT7",
+    "price": "$9.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-dreams-sel",
+  "lang": "ko",
+  "title": "꿈의 해석 핵심선집",
+  "titleEn": "The Interpretation of Dreams — Selected",
+  "author": "Sigmund Freud",
+  "group": "essays",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/Q73Jq",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-origin-species-sel",
+  "lang": "ko",
+  "title": "종의 기원 핵심선집",
+  "titleEn": "On the Origin of Species — Selected",
+  "author": "Charles Darwin",
+  "group": "essays",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/N5avq",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-wealth-nations-sel",
+  "lang": "ko",
+  "title": "국부론 핵심선집",
+  "titleEn": "The Wealth of Nations — Selected",
+  "author": "Adam Smith",
+  "group": "essays",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/gHNmM",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-republic-sel",
+  "lang": "ko",
+  "title": "국가 핵심선집",
+  "titleEn": "The Republic — Selected",
+  "author": "Plato",
+  "group": "philosophy",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/MRSkU",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-hamlet-sel",
+  "lang": "ko",
+  "title": "햄릿 핵심 장면 선집",
+  "titleEn": "Hamlet — Key Scenes",
+  "author": "William Shakespeare",
+  "group": "poetry",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/XlUxt",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-zarathustra-sel",
+  "lang": "ko",
+  "title": "차라투스트라는 이렇게 말했다 핵심 선집",
+  "titleEn": "Thus Spoke Zarathustra — Selected",
+  "author": "Friedrich Nietzsche",
+  "group": "philosophy",
+  "scope": "Selected",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/xrv2d",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-notes-underground-p1",
+  "lang": "ko",
+  "title": "지하로부터의 수기 제1부",
+  "titleEn": "Notes from Underground — Part 1",
+  "author": "Fyodor Dostoevsky",
+  "group": "fiction",
+  "scope": "Part 1",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/H1hRf",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-white-nights",
+  "lang": "ko",
+  "title": "백야",
+  "titleEn": "White Nights",
+  "author": "Fyodor Dostoevsky",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/Xr6xz",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-ivan-ilyich",
+  "lang": "ko",
+  "title": "이반 일리치의 죽음",
+  "titleEn": "The Death of Ivan Ilyich",
+  "author": "Leo Tolstoy",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/boEqL",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-communist-manifesto",
+  "lang": "ko",
+  "title": "공산당 선언",
+  "titleEn": "The Communist Manifesto",
+  "author": "Karl Marx & Friedrich Engels",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/US5bT",
+    "price": "$5.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-game-of-life",
+  "lang": "ko",
+  "title": "인생이라는 게임과 그 플레이법",
+  "titleEn": "The Game of Life and How to Play It",
+  "author": "Florence Scovel Shinn",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/diE7N",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-five-rings",
+  "lang": "ko",
+  "title": "오륜서",
+  "titleEn": "The Book of Five Rings",
+  "author": "Miyamoto Musashi",
+  "group": "philosophy",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/Mp5R7",
+    "price": "$7.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-acres-diamonds",
+  "lang": "ko",
+  "title": "다이아몬드 밭",
+  "titleEn": "Acres of Diamonds",
+  "author": "Russell H. Conwell",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/IWE83",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/2wYkU",
+    "price": "$9.00",
+    "variant": "Audiobook Edition"
+   },
+   {
+    "store": "gumroad",
+    "url": "https://moneyarchivelab.gumroad.com/l/acres-of-diamonds-korean",
+    "price": "$9.00",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-live-on-24h",
+  "lang": "ko",
+  "title": "하루 24시간으로 사는 법",
+  "titleEn": "How to Live on Twenty-Four Hours a Day",
+  "author": "Arnold Bennett",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/P1Nim",
+    "price": "$5.99",
+    "variant": ""
+   },
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/DhZPq",
+    "price": "$9.00",
+    "variant": "Audiobook Edition"
+   }
+  ]
+ },
+ {
+  "id": "ko-getting-rich",
+  "lang": "ko",
+  "title": "부자가 되는 과학",
+  "titleEn": "The Science of Getting Rich",
+  "author": "Wallace D. Wattles",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/ymk4H",
+    "price": "$9.00",
+    "variant": "Audiobook Edition"
+   }
+  ]
+ },
+ {
+  "id": "ko-as-a-man-thinketh",
+  "lang": "ko",
+  "title": "생각이 사람을 만든다",
+  "titleEn": "As a Man Thinketh",
+  "author": "James Allen",
+  "group": "essays",
+  "scope": "Full Text",
+  "pages": null,
+  "offers": [
+   {
+    "store": "payhip",
+    "url": "https://payhip.com/b/oDQcw",
+    "price": "$9.00",
+    "variant": "Audiobook Edition"
+   }
+  ]
+ },
+ {
+  "id": "ko-oh-hee-ryung",
+  "lang": "ko",
+  "title": "오 헨리 베스트 단편선",
+  "titleEn": "Selected Short Stories of O. Henry",
+  "author": "O. Henry",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": 132,
+  "offers": [
+   {
+    "store": "ctee",
+    "url": "https://ctee.kr/item/store/147445",
+    "price": "₩4,900",
+    "variant": ""
+   },
+   {
+    "store": "gumroad",
+    "url": "https://moneyarchivelab.gumroad.com/l/o-henry-selected-stories-kr",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-maupassant-best",
+  "lang": "ko",
+  "title": "모파상 베스트 단편선",
+  "titleEn": "Selected Short Stories of Guy de Maupassant",
+  "author": "Guy de Maupassant",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": 163,
+  "offers": [
+   {
+    "store": "ctee",
+    "url": "https://ctee.kr/item/store/152675",
+    "price": "₩4,900",
+    "variant": ""
+   }
+  ]
+ },
+ {
+  "id": "ko-jack-london-best",
+  "lang": "ko",
+  "title": "잭 런던 베스트 단편선",
+  "titleEn": "Best Short Stories of Jack London",
+  "author": "Jack London",
+  "group": "fiction",
+  "scope": "Full Text",
+  "pages": 106,
+  "offers": [
+   {
+    "store": "gumroad",
+    "url": "https://moneyarchivelab.gumroad.com/l/best-short-stories-of-jack-london-korean-edition-ko",
+    "price": "$3.99",
+    "variant": ""
+   }
+  ]
+ }
+]
