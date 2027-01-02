@@ -33,3 +33,13 @@ Nineteen titles — eighteen English editions and one Korean edition. Store link
 ## Public domain & disclosure
 
 Every text was first published before 1931 and its author died more than 70 years ago. Source editions are listed on each book's colophon. Editorial formatting, typesetting and metadata were prepared with AI-assisted tools under human editorial review (2026 AI disclosure in each colophon).
+
+## Edition A — Global Hydrated Classics (416 prepared editions)
+
+Haebom Edition A expands the catalog with **416 single-volume English editions** hydrated from verified Project Gutenberg public-domain texts (rights gate: `GLOBAL_PD_CLEARED` only) and produced as complete PDF + EPUB files with cover, title page, colophon, five-language edition note, reading guide and the 2026 AI Basic Act disclosure (EN/KO).
+
+- Status: **prepared and verified — global store listing pending** (no payment links yet; not counted as LIVE).
+- Machine-readable catalog: [`edition-a-catalog.json`](edition-a-catalog.json).
+- Duplicate / rights audit: every one of the 680 batch slots was screened against cross-batch PG IDs, the Muse 102 CSV, the 19 live hub titles, the Gumroad queue and 「책을 나누다 · 모두의 도서관」; anthology/selected editions were quarantined for review (`DUP_REVIEW`) and are not listed.
+
+Totals: 19 store-live titles (97 storefront links) + 416 Edition A prepared editions.
